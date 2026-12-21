@@ -2,7 +2,7 @@
 
 Public SFW media hosting for **Kama Pro Studio** social publishing.
 
-- Official Ko-fi Hub: https://ko-fi.com/kamaprostudio
+- Official Studio Gallery: https://kama0630-cmyk.github.io/
 - X: https://x.com/kamaprostudio
-- Instagram: https://www.instagram.com/kama0630e/
-- Pinterest: https://www.pinterest.com/kama0630e/
+- Instagram: https://www.instagram.com/kamaprostudio/
+- Pinterest: https://www.pinterest.com/kamaprostudio/
